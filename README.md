@@ -2,7 +2,7 @@
 
 **Engineering lead at Findest · Building Qind · Amsterdam**
 
-[Try Qind](https://qind.ai/) · [Explore Devbox](https://github.com/obegendi/Devbox) · [Read my writing](https://orhunbegendi.medium.com/) · [Say hi on LinkedIn](https://www.linkedin.com/in/orhun-begendi/)
+[Try Qind](https://qind.ai/) · [Read my writing](https://orhunbegendi.medium.com/) · [Say hi on LinkedIn](https://www.linkedin.com/in/orhun-begendi/)
 
 > **I’m building the tool I wish I had the last time I thought, “I know I saved that somewhere.”**
 
@@ -11,7 +11,6 @@
 | Project | What it does |
 | --- | --- |
 | **[Qind](https://qind.ai/)** | A second brain for the notes, links, and files you don’t want to lose. Save something once, find it from any device, and ask questions that take you back to the source. |
-| **[Devbox](https://github.com/obegendi/Devbox)** | A developer stack for running and exploring monitoring tools. |
 | **[RentBear](https://rentbear.co/)** | Find a place to live, get listing alerts, or search for a place together. |
 
 ## On my workbench
