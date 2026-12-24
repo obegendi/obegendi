@@ -1,24 +1,28 @@
-<h1 align="center">Hi 👋, I'm Orhun</h1>
-<h3 align="center">Turning code into solutions, One commit at a time!</h3>
+# Hi, I’m Orhun Beğendi
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=obegendi&label=Profile%20views&color=0e75b6&style=flat" alt="obegendi" /> </p>
+I lead engineering at [Findest](https://www.findest.com/), where I build AI tools for R&D teams. I’m based in Amsterdam. Outside work, I build products I want to use myself and small gadgets that make someone else’s day a little easier.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=obegendi" alt="obegendi" /></a> </p>
+## Why I’m building Qind
 
-- 🔭 I’m currently working on **IGOR AI**
+I’m trying to keep up in the AI era without turning my life into a search across ten apps. I want to save something once, find it from whatever device I’m on, and keep control of my data.
 
-- 💬 Ask me about **software architecture, distributed systems, programming languages, OOP**
+That’s why I’m building **[Qind](https://qind.ai/)**, my second brain. I want it to bring back the note I forgot I took, connect it to something I’m working on today, and take the next step when I ask it to. Saving things is the easy part. Making them useful again is what interests me.
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/orhun-begendi/](https://www.linkedin.com/in/orhun-begendi/)
+## What I’m working on lately
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/orhun-begendi/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/orhun-begendi/" height="30" width="40" /></a>
-<a href="https://medium.com/@orhunbegendi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="orhunbegendi" height="30" width="40" /></a>
-</p>
+- **Rust, desktop, and private AI.** I’m exploring what can run on-device: graph algorithms that connect related notes, semantic search that works without the exact keywords, and natural-language queries over a personal library.
+- **RAG and retrieval.** I work on combining keyword search, embeddings, and graph relationships so AI can find the right context and show where an answer came from.
+- **Harness engineering.** I use AI to move between languages in the same project. I’m interested in making that work dependable with clear tools, tests, and feedback loops, so agents can help with real work, not just demos.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://cassandra.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_cassandra/apache_cassandra-icon.svg" alt="cassandra" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.elastic.co" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.elastic.co/kibana" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+I’m also building **[RentBear](https://rentbear.co/)** to help people find a place to live, on their own or together. And for fun, I like building little utilities that do one useful thing well.
+
+## Selected stack
+
+- **Desktop & application development:** Rust · C#/.NET · TypeScript/React · Python
+- **Search & AI:** Elasticsearch · OpenSearch · pgvector · Qdrant · LangGraph
+- **Data & infrastructure:** PostgreSQL · MongoDB · Redis · Kubernetes
+
+[LinkedIn](https://www.linkedin.com/in/orhun-begendi/) · [Medium](https://medium.com/@orhunbegendi)
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=obegendi&show_icons=true&locale=en&layout=compact" alt="obegendi" /></p>
 
