@@ -1,31 +1,45 @@
-# Hi, I’m Orhun Beğendi
+# Orhun Beğendi
 
-I lead engineering at [Findest](https://www.findest.com/), where I build AI tools for R&D teams. I’m based in Amsterdam. Outside work, I build products I want to use myself and small gadgets that make someone else’s day a little easier.
+**Engineering lead at Findest · Building Qind · Amsterdam**
 
-## Why I’m building Qind
+[Try Qind](https://qind.ai/) · [Explore Devbox](https://github.com/obegendi/Devbox) · [Read my writing](https://orhunbegendi.medium.com/) · [Say hi on LinkedIn](https://www.linkedin.com/in/orhun-begendi/)
 
-I’m trying to keep up in the AI era without turning my life into a search across ten apps. I want to save something once, find it from whatever device I’m on, and keep control of my data.
+> **I’m building the tool I wish I had the last time I thought, “I know I saved that somewhere.”**
 
-That’s why I’m building **[Qind](https://qind.ai/)**, my second brain. I want it to bring back the note I forgot I took, connect it to something I’m working on today, and take the next step when I ask it to. Saving things is the easy part. Making them useful again is what interests me.
+## Start here
 
-## What I’m working on lately
+| Project | What it does |
+| --- | --- |
+| **[Qind](https://qind.ai/)** | A second brain for the notes, links, and files you don’t want to lose. Save something once, find it from any device, and ask questions that take you back to the source. |
+| **[Devbox](https://github.com/obegendi/Devbox)** | A developer stack for running and exploring monitoring tools. |
+| **[RentBear](https://rentbear.co/)** | Find a place to live, get listing alerts, or search for a place together. |
 
-- **Rust, desktop, and private AI.** I’m exploring what can run on-device: graph algorithms that connect related notes, semantic search that works without the exact keywords, and natural-language queries over a personal library.
-- **RAG and retrieval.** I work on combining keyword search, embeddings, and graph relationships so AI can find the right context and show where an answer came from.
-- **Harness engineering.** I use AI to move between languages in the same project. I’m interested in making that work dependable with clear tools, tests, and feedback loops, so agents can help with real work, not just demos.
+## On my workbench
 
-I’m also building **[RentBear](https://rentbear.co/)** to help people find a place to live, on their own or together. And for fun, I like building little utilities that do one useful thing well.
+- **Private AI on the desktop:** Rust, on-device graph algorithms, and natural-language search. I want to find things with the words I remember, not the words I originally used.
+- **RAG that shows its work:** combining keyword search, embeddings, and graph relationships so an answer points back to something you can check.
+- **Agent harnesses for real work:** I use AI to move between Rust, C#/.NET, TypeScript, and Python. I care more about the tools, tests, and feedback that make it dependable than how impressive the demo looks.
 
-## Selected stack
+At [Findest](https://www.findest.com/), I build AI tools for R&D teams. After hours, I like making small gadgets and utilities that fix one annoying thing for someone.
 
-- **Desktop & application development:** Rust · C#/.NET · TypeScript/React · Python
+## Two things to read
+
+- **[Why sharing files isn’t enough](https://qind.ai/blog/knowledge-handoff-sharing-files-isnt-enough)** · On handing over the context behind the work.
+- **[Moving from .NET to .NET Core, step by step](https://medium.com/hesapkurdu-development/netten-net-core-a-adim-adim-gecis-rehberi-82e00caa7bd8)** · A hands-on migration write-up from my Hesapkurdu days, in Turkish.
+
+<details>
+<summary><b>Stack, stats &amp; a little GitAnimal</b></summary>
+
+- **Desktop & app development:** Rust · C#/.NET · TypeScript/React · Python
 - **Search & AI:** Elasticsearch · OpenSearch · pgvector · Qdrant · LangGraph
 - **Data & infrastructure:** PostgreSQL · MongoDB · Redis · Kubernetes
-
-[LinkedIn](https://www.linkedin.com/in/orhun-begendi/) · [Medium](https://medium.com/@orhunbegendi)
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=obegendi&show_icons=true&locale=en&layout=compact" alt="obegendi" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=obegendi&show_icons=true&locale=en" alt="obegendi" /></p>
 
 <a href="https://www.gitanimals.org/en_US?utm_medium=image&utm_source=obegendi&utm_content=line">   <img     src="https://render.gitanimals.org/lines/obegendi?pet-id=666549336482061578"     width="900"     height="120"   /> </a>
+
+</details>
+
+**Got one small, annoying problem that deserves a tool?** [Tell me about it.](https://www.linkedin.com/in/orhun-begendi/)
